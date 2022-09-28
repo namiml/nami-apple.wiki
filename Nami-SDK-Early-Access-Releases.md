@@ -5,7 +5,8 @@
 ## New Features
 
 - Added new Smart Text variables: `pricePerMonth`, `durationInMonths`, `durationInMonthsSungular`, `periodInMonths`, `periodNumberInMonths`, `percentagePriceDifferenceFromSku`. See [Paywall Smart Text](https://docs.namiml.com/v2.0/docs/paywall-smart-text) for details.
-- Added `NamiCustomerManager.registerAccountStateHandler` to make it easier to respond to login and logout calls
+- Added `NamiCustomerManager.registerAccountStateHandler` to make it easier to respond to login and logout calls. See [SDK Reference](https://docs.namiml.com/v2.0/reference/registeraccountstatehandler) for details.
+- Support for paywalls with more than one group of products
 
 ## Bugfixes
 
