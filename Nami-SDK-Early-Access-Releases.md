@@ -19,7 +19,7 @@
 
 ## Maintenance
 
-- Improved error messages
+- Internal improvements to the CI/CD pipeline
 
 
 # v3.0.0-rc.02 (Jul 05, 2022)
