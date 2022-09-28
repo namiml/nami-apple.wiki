@@ -217,7 +217,7 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 - Fix for display of multi-month products in SDK generated paywall.
 - Removed built-in image reference from SDK paywall template.
 
-# v2.2.1
+# v2.2.1 (Jul 14, 2020)
 
 - Internal improvements
 
