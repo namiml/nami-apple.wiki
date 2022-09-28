@@ -10,11 +10,12 @@
 
 ## Bugfixes
 
-- Improve logging when incorrect App Platform ID is used
+- Fix logging when incorrect App Platform ID is used
 
 ## Enhancements
 
 - Improved support for new Paywall templates: Penguin, Pacific, Trident, Starfish & Mantis. See [Paywall Templates](https://docs.namiml.com/v2.0/docs/understanding-the-paywall-creator-layout) for details.
+- Improved log messages related to campaign launch.
 
 ## Maintenance
 
