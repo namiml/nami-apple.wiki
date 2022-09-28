@@ -1,4 +1,4 @@
-# v2.9.5 (July 24, 2022)
+# v2.9.5 (July 21, 2022)
 
 # Changelog
 
@@ -16,7 +16,7 @@
 - Update to internal StoreKit handling
 - Groundwork for future release
 
-# v2.9.3
+# v2.9.3 (Nov 29, 2021)
 
 # Changelog
 
@@ -24,7 +24,7 @@
 
 - Fixed bug where apps with multiple paywalls with different SKU styles would sometimes render with an incorrect style
 
-# v2.9.2
+# v2.9.2 (Sep 29, 2021)
 
 # Changelog
 
@@ -32,7 +32,7 @@
 
 - Fixed incorrect Nami API hostname for new v2 SDK APIs.  Please use this version over any version 2.9.1 or later.
 
-# v2.9.1
+# v2.9.1 (Aug 30, 2021)
 
 # Changelog
 
@@ -47,7 +47,7 @@
 
 - Added additional SDK configuration logging when `NamiLogLevel` set to `.debug`
 
-# v2.9.0
+# v2.9.0 (Aug 22, 2021)
 
 **Deprecated** - This version should not be used with the Nami Platform. Please use version 2.9.2 or higher.
 
@@ -67,7 +67,7 @@
 
 - Fixed issue where paywall opened in landscape orientation does not properly render when switched to portrait orientation
 
-# v2.8.1
+# v2.8.1 (Aug 14, 2021)
 
 **Deprecated** - This version should not be used with the Nami platform.  Please use version 2.9.2 or higher.
 
@@ -77,7 +77,7 @@
 
 - Removed dSym files for Nami XCFramework.
 
-# v2.8.0
+# v2.8.0 (Aug 10, 2021)
 
 **Deprecated** - This version should not be used with the Nami platform.  Please use version 2.9.2 or higher.
 
@@ -109,7 +109,15 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 - Improved how the Paywall Creator handles large elements on paywalls to ensure no elements overlap
 - Added support for simulators running on M1 chips
 
-# v2.7.0
+# v2.7.1 (Apr 19, 2022)
+
+# Changelog
+
+## Bugfixes
+
+- Update to internal StoreKit handling
+
+# v2.7.0 (May 22, 2021)
 
 **Added**
 
@@ -118,7 +126,7 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 - Added `purchaseTerms` and `namiSkus` to `NamiPaywall` to help with linked paywall construction.
 - Added `presentCodeRedemptionSheet` to `NamiPaywallManager`.  Use to allow redemption of iOS 14 offer codes.
 
-# v2.6.0
+# v2.6.0 (Mar 11, 2021)
 
 **Added**
 
@@ -128,19 +136,19 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 
 - Preload all paywall background images as soon as SDK is initialized.
 
-# v2.5.3
+# v2.5.3 (Mar 04, 2021)
 
 **Improvements**
 
 - Add Xamarin configuration support.
 
-# v2.5.2
+# v2.5.2 (Feb 26, 2021)
 
 **Bugfixes**
 
 - `raisePaywall` with a specific Developer Paywall ID will now trigger the callback for Linked Paywalls.
 
-# v2.5.1
+# v2.5.1 (Feb 17, 2021)
 
 **Improvements**
 
@@ -153,7 +161,7 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 
 - improved rendering of paywall in landscape mode where background color would sometimes be visible.
 
-# v2.5.0
+# v2.5.0 (Feb 02, 2021)
 
 - Use multiple paywalls with your app!  The raisePaywall method now supports raising any paywall by its developer ID defined in the Control Center.
 - Paywall Creator paywalls opened in landscape orientation on phones now switch to render in portrait orientation to ensure all elements are visible.
@@ -162,25 +170,25 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 - Improvements to how the SDK cleans up open tasks when the app session ends.
 - Fixed issue where close button with shadow would appear pixelated.
 
-# v2.4.4
+# v2.4.4 (Dec 07, 2020)
 
 - Send receipt data to Nami more frequently for entitlement verification.
 - Improved logging when issues occur with retrieving data from StoreKit.
 - Improved support for testing with StoreKit config files enabled in Xcode for iOS 14.
 
-# v2.4.3
+# v2.4.3 (Nov 25, 2020)
 
 - Expired purchases often get stuck in Apple's sandbox and mess up testing. We now ensure those get cleared out for you so you don't have to worry about it.
 
-# v2.4.2
+# v2.4.2 (Nov 23, 2020)
 
 - Adjust featured item spacing on Nami paywalls.
 
-# v2.4.1
+# v2.4.1 (Nov 19, 2020)
 
 - Fixed issue with background calls to Nami on app close sometimes stalling.
 
-# v2.4.0
+# v2.4.0 (Nov 18, 2020)
 
 - New styling options for Nami No-Code paywalls.
 - Improved Nami paywall design.
@@ -188,15 +196,15 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 - If paywall auto-raise is set to every session, first app launch will raise paywall.
 - Various stability improvements.
 
-# v2.3.2
+# v2.3.2 (Oct 14, 2020)
 
 - Grant temporary entitlement immediately on purchase until validation of purchase completes.
 
-# v2.3.1
+# v2.3.1 (Aug 25, 2020)
 
 - purchasesChangedHandler no longer called for entitlement changes.  Please use NamiEntilementManager.entitlementsChangedHandler instead.
 
-# v2.3.0
+# v2.3.0 (Aug 24, 2020)
 
 - Blocking paywalls now cannot be closed by swiping down, you must click the button.
 - Added NamiPaywallManager applicationBlockingPaywallClosedHandler call for custom handling of blocking paywalls.
@@ -204,7 +212,7 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 - bypassStore setting now only located in NamiConfig, cannot be changed through NamiPurchaseManager.
 - Internal improvements to reduce SDK network call volume.
 
-# v2.2.2
+# v2.2.2 (Jul 28, 2020)
 
 - Fix for display of multi-month products in SDK generated paywall.
 - Removed built-in image reference from SDK paywall template.
@@ -213,7 +221,7 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 
 - Internal improvements
 
-# v2.2.0
+# v2.2.0 (Jul 13, 2020)
 
 - bypassStore no longer enabled by default in the simulator
 - Added consumptionCount to Consumable NamiPurchase objects.  Count is increased each time a consumable SKU is consumed via call to consumePurchasedSKU.
@@ -221,12 +229,12 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 - SDK logs now work with [[console.app](http://console.app/)](http://console.app) on MacOS Catalina.
 - Added call NamiPaywallManager.dismissNamiPaywallIfOpen to allow for presenting post-purchase messages that ensure they always appear after the Nami paywall has been dismissed.
 
-# v2.1.1
+# v2.1.1 (Jul 08, 2020)
 
 - You are now able to specify any combination of parameters for a NamiEntitlementSetter.
 - Internal Improvements.
 
-# v2.1.0
+# v2.1.0 (Jul 02, 2020)
 
 - Simplified purchase state enumeration to just have one Purchased state, use Entitlements to verify validity of current purchases.
 - Further improvements to StoreKit transaction processing.
@@ -234,18 +242,18 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 - Added ability to disable final "Purchase Complete" dialog if desired.
 - Other internal improvements.
 
-# v2.0.14
+# v2.0.14 (Jun 18, 2020)
 
 - Framework built with Xcode 11.13.1, so you can use either with current Catalina Xcode, or pre-Catalina Xcode.
 - Internal improvements.
 
-# v2.0.13
+# v2.0.13 (Jun 16, 2020)
 
 - Improvements to processing of Apple Sandbox transactions when the sandbox does not behave as expected.
 - Improvements to calls to Nami APIs.
 - Support for ordering SKUs on paywalls.
 
-# v2.0.12
+# v2.0.12 (Jun 10, 2020)
 
 - Improvements to handling cross-platform and cross-device entitlements.
 - Improved robustness around calls for Nami data collection.
@@ -253,62 +261,62 @@ Note that SDKs v2.7.0 and earlier are deprecated and you should switch to v2.8.0
 - Added a timeout to purchase transactions in the Apple Sandbox to deal with reliability issues where purchases often get stuck without completing.
 - Improvements to transaction observations in insights mode.
 
-# v2.0.11
+# v2.0.11 (Jun 03, 2020)
 
 - Internal improvements.
 
-# v2.0.10
+# v2.0.10 (Jun 02, 2020)
 
 - Internal improvements.
 
-# v2.0.9
+# v2.0.9 (Jun 01, 2020)
 
 - Update entitlements after setExternalIdentifier is called.
 - Activates the purchase handler callback when entitlements received from the Nami platform change.
 - Added lifecycle notifications around Nami paywall raising, closing with no purchase, and closing after purchase completes.
 - Internal reliability improvements.
 
-# v2.0.8
+# v2.0.8 (May 21, 2020)
 
 - Internal fix for storing entitlements.
 
-# v2.0.7
-
+# v2.0.7 (May 21, 2020)
+ 
 - Improved processing of StoreKit transactions related to repeated purchase attempts.
 - Improved handling of cross-device and cross-platform entitlements and external ids.
 - Improved handling of switches between AppPlatformIDs.
 - Added additional logging around StoreKit transaction processing.
 
-# v2.0.6
+# v2.0.6 (May 18, 2020)
 
 - Improve messages displayed during purchase process for one time purchases and subscriptions.
 
-# v2.0.5
+# v2.0.5 (May 17, 2020)
 
 - Changes to ML data sent to Nami.
 - Fix for Entitlements being reset and sent to Nami.
 - Improvements to reliability when switching between App Platform IDs.
 
-# v2.0.4
+# v2.0.4 (May 14, 2020)
 
 - Improved reliability around sending external identifiers to Nami server.
 
-# v2.0.3
+# v2.0.3 (May 08, 2020)
 
 - Added consumePurchasedSKU to NamiPurchaseManager
 
-# v2.0.2
+# v2.0.2 (Apr 24, 2020)
 
 - bypassStore now allows you to test purchase flows for products that are not setup on App Store Connect
 - Added public access to NamiEntitlement properties
 - Improvements to internal API calls
 
-# v2.0.1
+# v2.0.1 (Apr 09, 2020)
 
 - Send ML and core content and core action data in all app environments
 - Added a developmentMode flag to NamiConfiguration to move all API calls out of the background
 
-# v2.0.0
+# v2.0.0 (Apr 08, 2020)
 
 Nami has deprecated all v1.x.x versions of the SDK.  Please only use v2.0.0+ for compatibility with the Nami platform.
 
@@ -327,24 +335,24 @@ For more details on new features, please visit https://docs.namiml.com/.
 - We now only support XCFramework, XCode 11+, and CocoaPods 1.9+.
 - Carthage support dropped until support for XCFramework files becomes available.
 
-# v1.11.0
+# v1.11.0 (Feb 14, 2020)
 
 - Added helper methods for finding original application purchase version, and version comparison.
 - NamiReceiptWrapper now provides visibility to full Apple return dictionary from verifyReceipt call.
 
-# v1.10.1
+# v1.10.1 (Feb 12, 2020)
 
 - Added extra guard code and logging around Nami Profile.
 - Compiled for Xcode 11.3.1
 
-# v1.10.0
+# v1.10.0 (Jan 28, 2020)
 
 - Stability fixes around calls for Nami session.
 - Added backup call to trigger startup code for React Native.
 - Added fetchCustomPaywallMetaForDeveloperID() call to get paywall definitions for alternate paywalls.
 - Made presentNamiPaywall() public so that developers could make use of the internal Nami paywall through a custom paywall meta definition.
 
-# v1.9.0
+# v1.9.0 (Dec 18, 2019)
 
 - Simplified method and parameter names, see [https://docs.namiml.com/reference](https://docs.namiml.com/reference).
 - Added support for disabling auto-raise limits for triggered paywalls.
@@ -355,7 +363,7 @@ For more details on new features, please visit https://docs.namiml.com/.
 - Added `canRaisePaywall` method to determine if the SDK has enough data to raise a paywall.
 - Improvements to tracking of paywall impressions and transactions.
 
-# v1.8.0
+# v1.8.0 (Nov 04, 2019)
 
 - Xcode 11 now used for primary framework builds, Xcode 10.3 frameworks in Xcode10-3 folder.
 - Added environment to cart signals sent to Nami, so testing purchases can be checked with Nami.
@@ -363,7 +371,7 @@ For more details on new features, please visit https://docs.namiml.com/.
 - Fix consumable product consumption in SDK, so that purchases are not remembered.
 - Compiled framework to optimize for smaller build size.
 
-# v1.7.0
+# v1.7.0 (Oct 25, 2019)
 
 - Use iOS Keychain internally to record purchases.
 - Minor fixes for Dark Mode UI in Nami paywalls.
@@ -374,16 +382,16 @@ For more details on new features, please visit https://docs.namiml.com/.
 - Improved sending of purchase signals.
 - Improved processing of multiple adjacent transactions from StoreKit.
 
-# v1.6.1
+# v1.6.1 (Oct 25, 2019)
 
 - Fixed issue with sending Nami profile on launch of application.
 
-# v1.6.0
+# v1.6.0 (Oct 01, 2019)
 
 - Dark Mode support for Nami paywalls.
 - Adds support for paywalls in iMessage Extensions!  Note that special setup is required.
 
-# v1.5.0
+# v1.5.0 (Sep 26, 2019)
 
 - Adds Xcode 11 support via XCFramework, available in XCode11/
 - Improved Objective-C visibility for some classes like NamiMetaPurchase.
@@ -393,7 +401,7 @@ For more details on new features, please visit https://docs.namiml.com/.
 - Reduces frequency of profile data transmissions.
 - Improves iOS 13 support.
 
-# v1.4.0
+# v1.4.0 (Sep 25, 2019)
 
 - Support for 3rd party analytics services like Adobe and Google Analytics - Paid Enterprise Feature
 - Added example projects demonstrating Adobe and Google Analytics integration
@@ -403,7 +411,7 @@ For more details on new features, please visit https://docs.namiml.com/.
 - Added paywall gating mechanism so application can always choose to veto paywall raise.
 - Purchase handler callbacks now always occur on main thread.
 
-# v1.3.0
+# v1.3.0 (Aug 09, 2019)
 
 - Nami SDK now supports ObjectiveC.
 - Added support for Carthage distribution.
@@ -414,7 +422,7 @@ For more details on new features, please visit https://docs.namiml.com/.
 - Minor UI fixes to terms text in paywalls.
 - Paywall links for Terms and Privacy Policy now open in-app Safari browser.
 
-# v1.2.0
+# v1.2.0 (Jul 23, 2019)
 
 - **Built for Xcode 10.3, if you still use Xcode 10.2 use framework located in Xcode10-2 folder.**
 - Added support of additional paywall features for sign-in, restore and legal items.
@@ -429,15 +437,15 @@ For more details on new features, please visit https://docs.namiml.com/.
 - Improves helpers for parsing receipt purchase fragments.
 - Added method to NamiLogging to handle simpler logging.
 
-# v1.1.0
-
+# v1.1.0 (Jul 15, 2019)
+ 
 - Added a simple demo app to illustrate how the SDK works.
 - Added mechanism to clear bypassStoreKit purchases.
 - Improved handling of the StoreKit transaction queue.
 - Fixed persistence of StoreKit and bypassStoreKit purchases.
 - Improved logging provider to be passed simpler non-http messaging.
 
-# v1.0.0
+# v1.0.0 (Jun 28, 2019)
 
 First release of the Nami Smart Paywall Platform for iOS SDK.   To request an invite, visit [https://www.nami.ml/request](https://www.nami.ml/request).
 
