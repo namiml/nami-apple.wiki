@@ -14,8 +14,8 @@
 
 ## Enhancements
 
-- Improved support for [Paywall Templates](https://docs.namiml.com/v2.0/docs/understanding-the-paywall-creator-layout): Penguin, Pacific, Trident, Starfish, Mantis & Venice. See  for details.
-- Improved log messages related to campaign launch.
+- Improved support for [Paywall Templates](https://docs.namiml.com/v2.0/docs/understanding-the-paywall-creator-layout): Penguin, Pacific, Trident, Starfish, Mantis & Venice
+- Improved log messages related to campaign launch
 
 ## Maintenance
 
