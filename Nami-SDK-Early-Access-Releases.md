@@ -1,11 +1,29 @@
+# v3.0.0-rc.03 (Oct 17, 2022)
+
+# Changelog
+
+## Bugfixes
+
+- Fixed issue with featured badge and [Paywall Smart Text](https://docs.namiml.com/docs/paywall-smart-text) on some paywall templates
+
+## Enhancements
+
+- Improved support Nami cross-platform SDKs (e.g. Flutter, React Native, Xamarin)
+- Improved error handling related to campaign launch
+- Add initial support for upcoming paywall templates
+
+## Maintenance
+
+- Internal improvements to the CI/CD pipeline
+
 # v3.0.0-rc.03 (Sep 30, 2022)
 
 # Changelog
 
 ## New Features
 
-- Added new [Paywall Smart Text](https://docs.namiml.com/v2.0/docs/paywall-smart-text)variables: `pricePerMonth`, `durationInMonths`, `durationInMonthsSingular`, `periodInMonths`, `periodNumberInMonths`, `percentagePriceDifferenceFromSku`
-- Added `NamiCustomerManager.registerAccountStateHandler` to make it easier to respond to login and logout calls. See [SDK Reference](https://docs.namiml.com/v2.0/reference/registeraccountstatehandler) for details.
+- Added new [Paywall Smart Text](https://docs.namiml.com/docs/paywall-smart-text)variables: `pricePerMonth`, `durationInMonths`, `durationInMonthsSingular`, `periodInMonths`, `periodNumberInMonths`, `percentagePriceDifferenceFromSku`
+- Added `NamiCustomerManager.registerAccountStateHandler` to make it easier to respond to login and logout calls. See [SDK Reference](https://docs.namiml.com/reference/registeraccountstatehandler) for details.
 - Support for paywalls with more than one group of products
 
 ## Bugfixes
@@ -14,7 +32,7 @@
 
 ## Enhancements
 
-- Improved support for [Paywall Templates](https://docs.namiml.com/v2.0/docs/understanding-the-paywall-creator-layout): Penguin, Pacific, Trident, Starfish, Mantis & Venice
+- Improved support for [Paywall Templates](https://docs.namiml.com/docs/understanding-the-paywall-creator-layout): Penguin, Pacific, Trident, Starfish, Mantis & Venice
 - Improved log messages related to campaign launch
 
 ## Maintenance
