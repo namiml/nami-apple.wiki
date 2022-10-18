@@ -8,7 +8,7 @@
 
 ## Enhancements
 
-- Improved support Nami cross-platform SDKs (e.g. Flutter, React Native, Xamarin)
+- Improved support for Nami cross-platform SDKs (e.g. Flutter, React Native, Xamarin)
 - Improved error handling related to campaign launch
 - Add initial support for upcoming paywall templates
 
