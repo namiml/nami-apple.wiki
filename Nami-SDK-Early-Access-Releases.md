@@ -1,3 +1,15 @@
+# v3.0.0-rc.05 (Oct 25, 2022)
+
+# Changelog
+
+## New Features
+
+- Added `NamiCustomerManager.deviceId` to access Nami's unique identifier for the device
+
+## Bugfixes
+
+- Fix data type for `campaignType` surfaced via `NamiAnalyticsSupport` 
+
 # v3.0.0-rc.04 (Oct 18, 2022)
 
 # Changelog
