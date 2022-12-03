@@ -1,3 +1,24 @@
+# v3.0.0-rc.06 (Dec 2, 2022)
+
+# Changelog
+
+## Breaking Changes
+
+- Framework is now called `NamiApple`. No client API changes, but Swift projects now need to `import NamiApple` 
+- Changed callback from `NamiPaywallManager.registerClosedHandler` to align with Nami Android SDK behavior
+
+## New Features
+
+- Allow `NamiLanguageCode` to be used in `configure` to override use of device's current locale language for paywall localization
+- Add optional callback to `NamiCampaignManager.launch` which surfaces `NamiPaywallAction` events for interactions with a paywall
+
+## Enhancements
+- Improve symbol support for paywall templates with icons
+
+## Bugfixes
+
+- Fix data type for `campaignType` surfaced via `NamiAnalyticsSupport` 
+
 # v3.0.0-rc.05 (Oct 25, 2022)
 
 # Changelog
