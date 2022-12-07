@@ -1,3 +1,9 @@
+# v3.0.0-rc.07 (Dec 7, 2022)
+
+# Changelog
+
+- Fix CI/CD workflow to continue to build project with Xcode 13.2.1
+
 # v3.0.0-rc.06 (Dec 2, 2022)
 
 # Changelog
