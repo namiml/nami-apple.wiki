@@ -1,3 +1,11 @@
+# v2.9.6 (December 13, 2022)
+
+# Changelog
+
+## Enhancements
+
+- `setExternalIdentifier` and `clearExternalIdentifier` now support optional completion handlers
+
 # v2.9.5 (July 21, 2022)
 
 # Changelog
