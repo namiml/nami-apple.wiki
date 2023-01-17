@@ -2,8 +2,9 @@
 
 # Changelog
 
-## Breaking Change
+## Breaking Changes
 - Framework is now called `NamiApple`. No client API changes, but Swift projects now need to `import NamiApple` 
+- Many methods were renamed to simply the SDK implementation. See [SDK reference](https://docs.namiml.com/reference/) for full details.
 
 ## New Features
 
