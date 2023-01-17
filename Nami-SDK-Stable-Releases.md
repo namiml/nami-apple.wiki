@@ -1,3 +1,64 @@
+# v3.0.0 (January 17, 2022)
+
+# Changelog
+
+## New Features
+
+- Support for new generation of no-code paywall templates
+- Improved image caching for template paywalls.
+- Support for paywall a/b testing campaigns.
+- Support of paywall templates with multiple product groups
+- Support for paywall templates with product buttons that are separated from CTA action to start purchase flow
+- Add `sku.priceDifferenceFromSku` [Smart Text](https://docs.namiml.com/docs/paywall-smart-text) variable
+- Support for use case where Nami is used for paywall management, but customer has in-house code or a third-party for subscription & purchase management
+- Support for V1 of Brighton paywall template
+- Allow `NamiLanguageCode` to be used in `configure` to override use of device's current locale language for paywall localization
+- Add optional callback to `NamiCampaignManager.launch` which surfaces `NamiPaywallAction` events for interactions with a paywall
+- Added `NamiCustomerManager.deviceId` to access Nami's unique identifier for the device
+- Added new [Paywall Smart Text](https://docs.namiml.com/docs/paywall-smart-text)variables: `pricePerMonth`, `durationInMonths`, `durationInMonthsSingular`, `periodInMonths`, `periodNumberInMonths`, `percentagePriceDifferenceFromSku`
+- Added `NamiCustomerManager.registerAccountStateHandler` to make it easier to respond to login and logout calls. See [SDK Reference](https://docs.namiml.com/reference/registeraccountstatehandler) for details.
+- Support for paywalls with more than one group of products
+- Ability to optionally specify Vendor ID or Advertiser ID for advanced use cases
+- Added call to manually trigger refresh of entitlement state from Nami servers
+
+## Breaking Changes
+- Framework is now called `NamiApple`. No client API changes, but Swift projects now need to `import NamiApple` 
+- Changed callback from `NamiPaywallManager.registerClosedHandler` to align with Nami Android SDK behavior
+- Rename `NamiPaywallManager.registerClosedHandler` to `NamiPaywallManager.registerCloseHandler` for consistency across Nami SDKs.
+
+## Bug Fixes
+
+- Fix for border stroke position on certain paywall templates 
+- Fix scrolling behavior on paywalls with long content areas
+- Fix issue with cached config was not being used to setup SDK capabilities on launch
+- Fix an issue where the default selected sku wasn't usable to transact on paywall's with a CTA button
+- Fix data type for `campaignType` surfaced via `NamiAnalyticsSupport` 
+- Fixed issue with featured badge and [Paywall Smart Text](https://docs.namiml.com/docs/paywall-smart-text) on some paywall templates
+- Fix logging when incorrect App Platform ID is used
+- Refresh call in NamiEntitlementManager fixed
+- Internal fixes around handling of transactions
+- Handles larger data sets from Nami
+- Improved logging
+- Bug fixes and stability updates
+
+## Enhancements
+- Allow `sku.percentagePriceDifferenceFromSku`  [Smart Text](https://docs.namiml.com/docs/paywall-smart-text) variable to work in featured badge text
+- Provide public interface `NamiPurchaseManager.restorePurchases` which calls back to global handler registers via `NamiPurchaseManager.registerRestorePurchasesHandler`
+- Change PaywallActionHandler to return a full `NamiSKU`, and optionally a list of of `NamiPurchase` 
+- Improve symbol support for paywall templates with icons
+- Improved support for Nami cross-platform SDKs (e.g. Flutter, React Native, Xamarin)
+- Improved error handling related to campaign launch
+- Add initial support for upcoming paywall templates
+- Improved support for [Paywall Templates](https://docs.namiml.com/docs/understanding-the-paywall-creator-layout): Penguin, Pacific, Trident, Starfish, Mantis & Venice
+- Improved log messages related to campaign launch
+- Improvements that simplify campaign launch
+- Improvements when used by SwiftUI apps
+- SDK usability improvements including easier to understand method interfaces.
+
+## Maintenance
+
+- Internal improvements to the CI/CD pipeline
+
 # v2.9.6 (December 13, 2022)
 
 # Changelog
