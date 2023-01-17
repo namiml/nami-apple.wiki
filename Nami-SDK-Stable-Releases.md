@@ -2,6 +2,9 @@
 
 # Changelog
 
+## Breaking Change
+- Framework is now called `NamiApple`. No client API changes, but Swift projects now need to `import NamiApple` 
+
 ## New Features
 
 - Support for new generation of no-code paywall templates
@@ -20,11 +23,6 @@
 - Support for paywalls with more than one group of products
 - Ability to optionally specify Vendor ID or Advertiser ID for advanced use cases
 - Added call to manually trigger refresh of entitlement state from Nami servers
-
-## Breaking Changes
-- Framework is now called `NamiApple`. No client API changes, but Swift projects now need to `import NamiApple` 
-- Changed callback from `NamiPaywallManager.registerClosedHandler` to align with Nami Android SDK behavior
-- Rename `NamiPaywallManager.registerClosedHandler` to `NamiPaywallManager.registerCloseHandler` for consistency across Nami SDKs.
 
 ## Bug Fixes
 
@@ -45,6 +43,8 @@
 - Allow `sku.percentagePriceDifferenceFromSku`  [Smart Text](https://docs.namiml.com/docs/paywall-smart-text) variable to work in featured badge text
 - Provide public interface `NamiPurchaseManager.restorePurchases` which calls back to global handler registers via `NamiPurchaseManager.registerRestorePurchasesHandler`
 - Change PaywallActionHandler to return a full `NamiSKU`, and optionally a list of of `NamiPurchase` 
+- Changed callback from `NamiPaywallManager.registerClosedHandler` to align with Nami Android SDK behavior
+- Rename `NamiPaywallManager.registerClosedHandler` to `NamiPaywallManager.registerCloseHandler` for consistency across Nami SDKs.
 - Improve symbol support for paywall templates with icons
 - Improved support for Nami cross-platform SDKs (e.g. Flutter, React Native, Xamarin)
 - Improved error handling related to campaign launch
