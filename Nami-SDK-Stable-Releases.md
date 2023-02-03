@@ -1,3 +1,28 @@
+# v3.0.5 (February 2, 2022)
+
+Note: Nami Apple SDK is jumping versions to aligned with Nami Android, to reflect the fact that the SDKs are now synced in terms of supported features.
+
+# Changelog
+
+## New Features
+- Support for Carousel component on supported paywall templates
+- Support Dark Mode on supported paywall templates
+- Support loading font resources over the wire when available for supported paywall templates
+- Add optional `fullScreenPresentation` property to `NamiConfiguration`. Defaults to false. When true, paywalls will be displayed with `modalPresentationStyle .fullscreen`
+- Add additional purchase lifecycle context to `paywallActionHandler` (see NamiCampaignManager.launch) 
+
+## Bug Fixes
+- Ensure more responsive tap zones for paywall close buttons
+- Fix custom font loading when postscript name differs from font family and font style metadata
+- Make sure callbacks to `NamiEntitlementManager.registerActiveEntitlementsHandler` are made whenever updates are available
+- Ensure `purchase_selected_sku` action comes through through `paywallActionHandler` (see NamiCampaignManager.launch) 
+- Improve support for paywall text on iOS 13 & iOS 14
+- Fix processing of certain rgb color formats
+
+## Maintenance
+- Renamed mis-named `NamiPurchaseInternal` to `NamiPurchase`
+- Remove public interface to several internal methods 
+
 # v3.0.0 (January 17, 2022)
 
 # Changelog
