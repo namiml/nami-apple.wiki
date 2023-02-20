@@ -1,3 +1,12 @@
+# v3.0.6 (February 20, 2022)
+
+## New Features
+- Add new campaign management features to support using campaign availability to drive user interface elements. See `NamiCampaignManager` methods `allCampaigns`, `isCampaignAvailable`, `refresh` and `registerAvailableCampaignsHandler`
+- Add support for bringing your own IAP/subscription management implementation for supported plan types. See `NamiPurchaseManager` methods `registerBuySkuHandler` and `buySkuComplete`
+
+## Enhancements
+- Improvements to support paywall presentation in full screen (requests compatible templates)
+
 # v3.0.5 (February 2, 2022)
 
 Note: Nami Apple SDK is jumping versions to aligned with Nami Android, to reflect the fact that the SDKs are now synced in terms of supported features.
