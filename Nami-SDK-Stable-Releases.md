@@ -1,3 +1,14 @@
+# v3.0.7 (March 8, 2022)
+
+## New Features
+- Add new `NamiCustomerManager` methods `setCustomerAttribute`, `getCustomerAttribute`, `clearCustomerAttribute`, `clearAllCustomerAttributes` for paywall personalize features
+
+## Enhancements
+- Incremental improvement to campaign launch times
+- Utilize asynchronous loading for all paywall images
+- Add support for upcoming paywall templates
+- Add devices traits for upcoming campaign targeting use cases
+
 # v3.0.6 (February 20, 2022)
 
 ## New Features
