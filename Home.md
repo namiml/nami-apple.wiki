@@ -6,4 +6,5 @@ Here are resources related to the Nami Apple SDK:
 
 ## Documentation
 
+- [SDK Recipes](https://docs.namiml.com/recipes/)
 - [SDK Reference](https://docs.namiml.com/reference/)
