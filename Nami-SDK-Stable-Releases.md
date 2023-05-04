@@ -1,4 +1,20 @@
-# v3.0.7 (March 8, 2022)
+# v3.0.8 (May 8, 2022)
+
+## New Features
+- tvOS Support
+- Support for strikethrough text
+
+## Enhancements
+- Significant improvement to campaign launch times
+- Introduce paywall loading indicators for product load & waiting for the App Store purchase sheet
+- Add `NamiPaywallManager.registerRestoreRequestHandler` so customers paywall-only plans can respond to paywall restore requests
+- Improve iPad display
+
+## Breaking Changes
+- Legacy Linked & Paywall Creator paywalls are no longer supported
+- iOS 13 is no longer supported
+
+# v3.0.7 (March 8, 2023)
 
 ## New Features
 - Add new `NamiCustomerManager` methods `setCustomerAttribute`, `getCustomerAttribute`, `clearCustomerAttribute`, `clearAllCustomerAttributes` for paywall personalize features
@@ -9,7 +25,7 @@
 - Add support for upcoming paywall templates
 - Add devices traits for upcoming campaign targeting use cases
 
-# v3.0.6 (February 20, 2022)
+# v3.0.6 (February 20, 2023)
 
 ## New Features
 - Add new campaign management features to support using campaign availability to drive user interface elements. See `NamiCampaignManager` methods `allCampaigns`, `isCampaignAvailable`, `refresh` and `registerAvailableCampaignsHandler`
@@ -18,7 +34,7 @@
 ## Enhancements
 - Improvements to support paywall presentation in full screen (requests compatible templates)
 
-# v3.0.5 (February 2, 2022)
+# v3.0.5 (February 2, 2023)
 
 Note: Nami Apple SDK is jumping versions to aligned with Nami Android, to reflect the fact that the SDKs are now synced in terms of supported features.
 
@@ -43,7 +59,7 @@ Note: Nami Apple SDK is jumping versions to aligned with Nami Android, to reflec
 - Renamed mis-named `NamiPurchaseInternal` to `NamiPurchase`
 - Remove public interface to several internal methods 
 
-# v3.0.0 (January 17, 2022)
+# v3.0.0 (January 17, 2023)
 
 # Changelog
 
