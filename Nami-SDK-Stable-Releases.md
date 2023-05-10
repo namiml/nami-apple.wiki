@@ -6,7 +6,7 @@
 ## Enhancements
 - Improvements to tvOS focus
 - Improvements to paywalls on tvOS 4k devices
-- Include Campaign id, Campaign label (if available), and paywall id in PaywallActionHandler events
+- Include Campaign id, Campaign label (if available), and paywall id in `NamiPaywallActionHandler` events
 - Internal improvements to paywall template color handling
 
 # v3.0.8 (May 8, 2023)
