@@ -1,7 +1,7 @@
 # v3.0.9 (May 10, 2023)
 
 ## New Features
-- Link/unlink a device to a Customer Data Platform using `NamiCustomer.setCustomerDataPlatformId` and `NamiCustomer.clearCustomerDataPlatformId`. Add routing of success/error through NamiAccountStateHandler callback.
+- Link/unlink a device to a Customer Data Platform using `NamiCustomerManager.setCustomerDataPlatformId` and `NamiCustomerManager.setCustomerDataPlatformId `. Add routing of success/error through NamiAccountStateHandler callback.
 
 ## Enhancements
 - Improvements to tvOS focus
