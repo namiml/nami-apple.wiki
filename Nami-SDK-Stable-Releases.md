@@ -1,3 +1,8 @@
+# v3.0.11 (May 27, 2023)
+
+## Bug Fixes
+- Fix caching strategy on tvOS 
+
 # v3.0.10 (May 25, 2023)
 
 ## Bug Fixes
