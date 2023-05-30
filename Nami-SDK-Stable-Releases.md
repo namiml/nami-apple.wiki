@@ -1,3 +1,9 @@
+# v3.0.13 (May 30, 2023)
+
+## Enhancements
+- Add a public initializer for `NamiSKU` to support cross-platform frameworks
+- Add support for providing an initial config file to improve the first run experience
+
 # v3.0.12 (May 29, 2023)
 
 ## Enhancements
