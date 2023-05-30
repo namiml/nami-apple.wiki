@@ -1,3 +1,13 @@
+# v3.0.12 (May 29, 2023)
+
+## Enhancements
+- Add support for drop shadows in supporting paywall templates
+- Add support for paywall templates with multiple product sections
+
+## Bug Fixes
+- Fix caching strategy on tvOS 
+- Always allow `NamiPaywallManager.registerBuySkuManager` to be registered
+
 # v3.0.11 (May 27, 2023)
 
 ## Bug Fixes
