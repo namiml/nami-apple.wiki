@@ -1,3 +1,14 @@
+# v3.0.14 (May 31, 2023)
+
+# Changelog
+
+## Enhancements
+- Improved logic for determining where to present paywall from
+- Additional version of `NamiCampaignManager.launch` which accepts an optional view controller to present from
+
+## Bug Fixes
+- Properly register paywall close through the action handler when Apple TV remote menu button is pressed
+
 # v3.0.13 (May 30, 2023)
 
 ## Enhancements
