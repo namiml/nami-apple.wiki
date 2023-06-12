@@ -1,3 +1,19 @@
+# v3.0.15 (June 12, 2023)
+
+# Changelog
+
+## New Features
+- Support for whitelisting product groups at launch for supported multi-product group paywall templates
+- Support for passing custom K/V attributes at launch for supported advanced paywall templates
+- Support for seagull template
+
+## Enhancements
+- Major performance improvement which resolves main thread hang under certain circumstances on iOS 15
+- Support managing styles at the sku-level on supported paywall templates
+
+## Bugfix
+- Fix spacer expansion issue with scroll view resolving brighton footer text issue on large devices.
+
 # v3.0.14 (May 31, 2023)
 
 # Changelog
