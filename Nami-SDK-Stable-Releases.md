@@ -3,14 +3,17 @@
 # Changelog
 
 ## New Features
--
+- Support for deep linking campaigns
 
 ## Enhancements
--
+- tvOS paywall improvements for 1080p and 4k
+- Additional metadata included in `paywallActionHandler` callbacks
+- Support for dynamic sign-in control on supported templates
+- Support for custom accessibility hint for paywall product buttons
 
 ## Bugfix
--
-
+- Resolve issue with RGBA color format parsing
+- Resolve `NamiCampaignManager.isLoggedIn` not returning correct answer early in the SDK lifecycle
 
 # v3.0.15 (June 12, 2023)
 
