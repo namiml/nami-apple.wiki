@@ -1,7 +1,4 @@
-# v3.0.17 (Jun 27, 2023)
-
-# Changelog
-# v3.0.17 (Jun 27, 2023)
+# v3.0.18 (Jun 27, 2023)
 
 # Changelog
 
