@@ -3,13 +3,13 @@
 # Changelog
 
 ## New Features
--
+- Add anonymous mode - advanced use case
 
 ## Enhancements
--
+- Filter campaigns by device form factor
 
 ## Bugfix
--
+- Fix issue with products not loading on initial launch
 
 # v3.0.16 (June 16, 2023)
 
