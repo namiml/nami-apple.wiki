@@ -1,4 +1,4 @@
-# v3.0.17 (June 27, 2023)
+# v3.0.17 (Jun 27, 2023)
 
 # Changelog
 
@@ -11,7 +11,7 @@
 ## Bugfix
 - Fix issue with products not loading on initial launch
 
-# v3.0.16 (June 16, 2023)
+# v3.0.16 (Jun 16, 2023)
 
 # Changelog
 
@@ -28,7 +28,7 @@
 - Resolve issue with RGBA color format parsing
 - Resolve `NamiCampaignManager.isLoggedIn` not returning correct answer early in the SDK lifecycle
 
-# v3.0.15 (June 12, 2023)
+# v3.0.15 (Jun 12, 2023)
 
 # Changelog
 
