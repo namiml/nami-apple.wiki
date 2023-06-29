@@ -1,3 +1,10 @@
+# v3.0.19 (Jun 28, 2023)
+
+# Changelog
+
+## Bugfix
+- Resolve issue where urls passed into `paywallLaunchContext` were not getting cleared between launch
+
 # v3.0.18 (Jun 27, 2023)
 
 # Changelog
