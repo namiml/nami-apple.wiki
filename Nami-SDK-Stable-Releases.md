@@ -1,3 +1,10 @@
+# v3.0.20 (Jun 29, 2023)
+
+# Changelog
+
+## Bugfix
+- Allow paywall to launch if the parent view controller is modal
+
 # v3.0.19 (Jun 29, 2023)
 
 # Changelog
