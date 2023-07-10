@@ -7,7 +7,6 @@
 
 ## Bugfix
 - Detect paywall close if the user swipes away the view
-- Cleanup 
 
 ## Maintenance
 - Get rid of some dead code
