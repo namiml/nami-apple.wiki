@@ -1,3 +1,17 @@
+# v3.0.21 (Jul 10, 2023)
+
+# Changelog
+
+## Enhancement
+- Improve paywall raise when multiple UIWindows are found, including an optional Nami-supplied UIWindow instance.
+
+## Bugfix
+- Detect paywall close if the user swipes away the view
+- Cleanup 
+
+## Maintenance
+- Get rid of some dead code
+
 # v3.0.20 (Jun 29, 2023)
 
 # Changelog
