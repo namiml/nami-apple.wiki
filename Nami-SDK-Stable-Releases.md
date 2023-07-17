@@ -1,3 +1,11 @@
+# v3.0.24 (Jul 17, 2023)
+
+# Changelog
+
+## Bugfix
+- Fix thread data race which could result in a bad access crash
+- Fix issue in `NamiPaywallManager.registerBuySkuHandler` where the `NamiSKU` `id` field could be incorrect
+
 # v3.0.23 (Jul 11, 2023)
 
 # Changelog
