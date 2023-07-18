@@ -1,3 +1,11 @@
+# v3.0.25 (Jul 18, 2023)
+
+# Changelog
+
+## Enhancement
+- Add `NamiPaywallManager.isHidden` for advanced use case where Nami Window is in use.
+- Improve focus handling on tvOS with certain paywall templates
+
 # v3.0.24 (Jul 17, 2023)
 
 # Changelog
