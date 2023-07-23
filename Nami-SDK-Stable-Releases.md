@@ -745,4 +745,4 @@ First release of the Nami Smart Paywall Platform for iOS SDK.   To request an in
 - Simplify StoreKit development
 - Test purchase flows in StoreKit
 - Server-side StoreKit receipt verification
-- Label core content and user actions to enable machine learning based rules for your campaigns and paywalls# v2.9.2
+- Label core content and user actions to enable machine learning based rules for your campaigns and paywalls
