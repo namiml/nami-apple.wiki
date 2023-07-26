@@ -1,3 +1,33 @@
+# v3.1.1 (Jul 26, 2023)
+
+# Changelog
+
+## Bug Fixes
+- Fix public initializer for `NamiSKU` to avoid ambiguity
+
+# v3.1.0 (Jul 26, 2023)
+
+# Changelog
+
+## Breaking Changes
+- `NamiCampaignManager.launch` `paywallActionHandler` not returns a `NamiPaywallEvent` object instead of long list of parameters
+
+## New Features
+- Support for multi-page paywall templates
+- Support for animated product toggle component
+- Select paywall templates now support automatic eligibility detection for free trials, intro offers, and promotional offers
+
+## Enhancements
+- Support image alignment
+
+## Bug Fixes
+- Open legal links via external browser
+- Fix bug rendering all stops of gradients
+
+## Maintenance
+- Internal improvements and enhancements
+
+
 # v3.0.25 (Jul 18, 2023)
 
 # Changelog
