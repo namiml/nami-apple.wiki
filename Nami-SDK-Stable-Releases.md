@@ -1,3 +1,10 @@
+# v3.1.2 (Jul 27, 2023)
+
+# Changelog
+
+## Bug Fixes
+- Internal improvement for custom fonts
+
 # v3.1.1 (Jul 26, 2023)
 
 # Changelog
