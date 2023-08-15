@@ -1,3 +1,14 @@
+# v3.1.3 (Aug 15, 2023)
+
+# Changelog
+
+## Bug Fixes
+- Resolve performance issue on multi-page tvOS templates
+- Resolve issue with selecting default focus on product buttons
+- Fix tap area in segment picker component
+- Fix fill image issue in empty container component
+- Fix priceDifference and priceDifferencePercentage smart text substitutions
+
 # v3.1.2 (Jul 27, 2023)
 
 # Changelog
