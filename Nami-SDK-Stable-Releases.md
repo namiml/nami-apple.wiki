@@ -7,7 +7,7 @@
 - Improvements to reduce API requests to the Nami service when not necessary
 
 ## Bug Fixes
-- Resolve issue with `NamiEntitlementManager.active` not returning active entitlements from the server
+- Resolve issue with `NamiEntitlementManager.active` not reliabily returning active entitlements from the server
 - Correct an issue with image fill behavior
 
 # v3.1.3 (Aug 15, 2023)
