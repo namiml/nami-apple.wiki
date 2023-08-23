@@ -1,3 +1,15 @@
+# v3.1.4 (Aug 23, 2023)
+
+# Changelog
+
+## Enhancements
+- Initial compatibility for iOS and tvOS 17
+- Improvements to reduce API requests to the Nami service when not necessary
+
+## Bug Fixes
+- Resolve issue with `NamiEntitlementManager.active` not returning active entitlements from the server
+- Correct an issue with image fill behavior
+
 # v3.1.3 (Aug 15, 2023)
 
 # Changelog
