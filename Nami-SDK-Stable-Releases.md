@@ -10,6 +10,15 @@
 - Resolve issue with `NamiEntitlementManager.active` not reliabily returning active entitlements from the server
 - Correct an issue with image fill behavior
 
+## Note on changes to NamiEntitlementManager
+
+This release changes how `NamiEntitlementManager.active` gets its data. It now returns a provisional entitlement grant immediately after purchase, while waiting for server validation. The provisional grant has a TTL of 24 hours. We're going to refine this behavior in future SDK updates to:
+- Use a shorter TTL for provisional grants issued through sandbox purchases
+- Allow the provisional grant TTL to be configurable through optional Nami.configure parameter
+- Allow the provisional grants to be cleared manually via a NamiEntitlementManager.clearProvisionalEntitlementGrants
+
+In the mean time, if you are testing purchases and calling `NamiEntitlementManager.active` on this release, perform a clean re-install between purchase tests since a provision grant may still be valid (for 24 hours) even when an accelerated sandbox purchase has expired. 
+
 # v3.1.3 (Aug 15, 2023)
 
 # Changelog
