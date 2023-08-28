@@ -1,3 +1,16 @@
+# v3.1.5 (Aug 25, 2023)
+
+# Changelog
+
+## Enhancements
+- Paywalls-only plans: Add loading indicators on paywall products when purchase is initiated. Indicators are cleared upon `NamiPaywallManager.buySkuComplete` and `NamiPaywallManager.buySkuCancel` 
+- Set a shorter provisional entitlement TTL (3 minutes) when purchase environment is sandbox
+- Make provisional entitlement TTL configurable through optional Nami.configure value `provisionalGrantTTL`
+- Allow the provisional grants to be cleared manually via a `NamiEntitlementManager.clearProvisionalEntitlementGrants`
+
+## Bug Fixes
+- Resolve an issue where the current login or logout status was incorrect.
+
 # v3.1.4 (Aug 23, 2023)
 
 # Changelog
