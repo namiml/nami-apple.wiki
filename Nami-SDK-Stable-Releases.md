@@ -1,3 +1,10 @@
+# v3.1.6 (Aug 29, 2023)
+
+# Changelog
+
+## Enhancements
+- Improved iOS, tvOS 17 support
+
 # v3.1.5 (Aug 28, 2023)
 
 # Changelog
