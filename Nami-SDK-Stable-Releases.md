@@ -1,3 +1,18 @@
+# v3.1.7 (Sep 5, 2023)
+
+## New Features
+
+Add `NamiPaywallManager.registerDeeplinkActionHandler` so customers can implement their own logic to handler paywall buttons that trigger deep link actions. This can be used to either handle the "openURL" logic themselves, or implement custom logic to interpret the value passed through the handler and do whatever makes sense in the app context. 
+
+If this handler is not registered, the system will automatically open deep link URLs if a deep link action button on paywall is pressed. 
+
+## Bug Fixes
+
+- Ensure provisional entitlements carry the name or desc fields if populated in the Control Center
+
+## Enhancements
+- Surface pending purchase in the `paywallActionHandler` with new `PaywallActionType` `purchase_pending` instead of `purchase_unknown`
+
 # v3.1.6 (Aug 29, 2023)
 
 # Changelog
