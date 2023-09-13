@@ -1,3 +1,9 @@
+# v3.1.8 (Sep 13, 2023)
+
+## Bug Fixes
+
+- Resolve text truncation issue on iOS 17/tvOS 17
+
 # v3.1.7 (Sep 6, 2023)
 
 ## New Features
