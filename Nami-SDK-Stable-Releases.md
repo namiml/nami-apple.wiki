@@ -1,3 +1,9 @@
+# v3.1.9 (Sep 14, 2023)
+
+## Bug Fixes
+
+- Resolve issue with transaction reporting under certain plan types
+
 # v3.1.8 (Sep 13, 2023)
 
 ## Bug Fixes
