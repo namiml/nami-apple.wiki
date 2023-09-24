@@ -12,7 +12,7 @@
 # v3.1.10 (Sep 20, 2023)
 
 ## Enhancement
-- If we have campaign data, but not campaign's paywall id is not available, `NamiCampaignManager.isCampaignAvailable` now rules `false`. Use `NamiCampaignManager.isCampaignAvailable` to guard against a `NamiCampaignManager.launch` that would result in an error code on paywall raise.
+- If we have campaign data, but not campaign's paywall id is not available, `NamiCampaignManager.isCampaignAvailable` now returns `false`. Use `NamiCampaignManager.isCampaignAvailable` to guard against a `NamiCampaignManager.launch` that would result in an error code on paywall raise.
 
 # v3.1.9 (Sep 14, 2023)
 
