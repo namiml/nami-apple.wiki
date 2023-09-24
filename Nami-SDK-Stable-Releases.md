@@ -1,3 +1,14 @@
+# v3.1.11 (Sep 24, 2023)
+
+## Bug Fixes
+
+- tvOS: resolve what should happen when the remote back button happens on multi-page paywalls 
+- tvOS: Fix `page_change` events to ensure they are fired correctly on multi-page paywalls
+
+## Enhancements
+
+- Added `NamiPaywallManager.isPaywallOpen` to find out if a paywall is currently on screen
+
 # v3.1.10 (Sep 20, 2023)
 
 ## Enhancement
