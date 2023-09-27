@@ -1,6 +1,6 @@
 # Changelog
 
-# v3.1.13 (Sep 26, 2023)
+# v3.1.12 (Sep 26, 2023)
 
 ## Bug Fixes
 
@@ -12,20 +12,6 @@
 - Provide an optional callback when `Nami.configure` is complete
 - Provide error handling callbacks when Nami is not configured in `NamiCustomerManager methods
 - Expose `Nami.sdkConfigured` to let apps guard against calling into the SDK before being configured
-
-## Maintenance
-
-
-# v3.1.12 (Sep 26, 2023)
-
-## Bug Fixes
-
-- Guard `NamiPaywallManager.isPaywallOpen` if SDK has not been initialized
-- Only enable ML functionality on supported accounts
-
-## Enhancements
-
-- Provide an optional completion callback for `Nami.configure`
 
 # v3.1.11 (Sep 24, 2023)
 
