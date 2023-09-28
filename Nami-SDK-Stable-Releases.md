@@ -1,5 +1,18 @@
 # Changelog
 
+# v3.1.13 (Sep 28, 2023)
+
+## Bug Fixes
+
+- If the SDK hasn't been configured, background listeners -- if somehow initialized -- will do nothing.
+- Bug fix for multi-page paywall back action on mobile
+
+## Enhancements
+
+- Allow `Nami.configure` to be run again during the same session, if and only if, the app platform ID is different than the current configuration
+
+# Changelog
+
 # v3.1.12 (Sep 26, 2023)
 
 ## Bug Fixes
