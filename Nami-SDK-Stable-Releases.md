@@ -4,7 +4,7 @@
 
 ## Bug Fixes
 
-- If the SDK hasn't been configured, background listeners -- if somehow initialized -- will do nothing.
+- If the SDK hasn't been configured, background listeners will do nothing.
 - Bug fix for multi-page paywall back action on mobile
 
 ## Enhancements
