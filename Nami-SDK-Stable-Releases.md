@@ -1,5 +1,13 @@
 # Changelog
 
+# v3.1.14 (Oct 6, 2023)
+
+## Bugfixes
+- Don't show user facing text on paywall when an image can't load
+- Don't pass through a promo ID if it's not valid
+- Guards against API traffic if certain conditions are not met
+- Fix an issue where the transaction call would not send a valid payload
+
 # v3.1.13 (Sep 28, 2023)
 
 ## Bug Fixes
