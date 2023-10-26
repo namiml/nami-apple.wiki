@@ -1,5 +1,16 @@
 # Changelog
 
+# v3.1.15 (Oct 23, 2023)
+
+## Enhancement
+- Support for advanced carousels
+- Support for table component
+
+## Bugfixes
+- Fix issue with eligibility detection for templates using launch context product groups
+- Fix issue with container component appearing when it shouldn't
+- Fix issue with close button not appearing 
+
 # v3.1.14 (Oct 6, 2023)
 
 ## Bugfixes
