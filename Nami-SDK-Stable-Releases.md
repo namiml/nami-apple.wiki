@@ -1,9 +1,20 @@
 # Changelog
 
+# v3.1.16 (Nov 1, 2023)
+
+# Changelog
+
+## Bug Fixes
+- Resolves an issue where subscription and IAP products couldn't both be on the same paywall
+
+## Enhancements
+
+- Support for ${sku.pricePerDay} smart text
+- Simplify `NamiPurchaseSuccess` for paywall-only plans
+
 # v3.1.15 (Oct 23, 2023)
 
 ## Enhancement
-- Support for advanced carousels
 - Support for table component
 
 ## Bugfixes
