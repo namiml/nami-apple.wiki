@@ -1,11 +1,8 @@
 # Changelog
 
-# v3.1.16 (Nov 1, 2023)
+# v3.1.17 (Nov 1, 2023)
 
 # Changelog
-
-## Bug Fixes
-- Resolves an issue where subscription and IAP products couldn't both be on the same paywall
 
 ## Enhancements
 
