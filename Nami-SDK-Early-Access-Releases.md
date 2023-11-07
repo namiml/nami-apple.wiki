@@ -1,3 +1,12 @@
+# v3.1.18-beta.01 (Nov 6, 2023)
+
+# Changelog
+
+## Enhancements
+- Add validate product groups feature flag that will block paywall raise and return `LaunchCampaignError.PRODUCT_GROUPS_NOT_FOUND` if on
+- Report product load errors if feature flag is enabled, returning launch error code `LaunchCampaignError.PRODUCT_DATA_NOT_FOUND`. Can callback after a successful campaign launch.
+
+
 # v3.0.0-rc.07 (Dec 7, 2022)
 
 # Changelog
