@@ -7,10 +7,6 @@
 ## Bug Fixes
 - Fix issue with promotional eligibility key for tvOS paywalls
 
-## Enhancements
-- Add validate product groups feature flag that will block paywall raise and return `LaunchCampaignError.PRODUCT_GROUPS_NOT_FOUND` if on
-- Report product load errors if feature flag is enabled, returning launch error code `LaunchCampaignError.PRODUCT_DATA_NOT_FOUND`. Can callback after a successful campaign launch.
-
 # v3.1.17 (Nov 1, 2023)
 
 # Changelog
