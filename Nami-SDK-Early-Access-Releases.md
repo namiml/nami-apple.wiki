@@ -1,3 +1,11 @@
+# v3.1.19-beta.01 (Nov 6, 2023)
+
+# Changelog
+
+## Enhancements
+- Add initial support for a checkbox component
+
+
 # v3.1.18-beta.01 (Nov 6, 2023)
 
 # Changelog
