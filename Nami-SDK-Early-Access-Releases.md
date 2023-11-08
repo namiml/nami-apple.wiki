@@ -3,7 +3,7 @@
 # Changelog
 
 ## Enhancements
-- Add initial support for a checkbox component
+- Initial support for Ventura paywall template
 
 
 # v3.1.18-beta.01 (Nov 6, 2023)
