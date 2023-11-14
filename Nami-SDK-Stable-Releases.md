@@ -1,4 +1,8 @@
+# v3.1.19 (Nov 13, 2023)
+
 # Changelog
+
+Version bump.
 
 # v3.1.18 (Nov 7, 2023)
 
