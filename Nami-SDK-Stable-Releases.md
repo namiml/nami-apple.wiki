@@ -1,19 +1,15 @@
-# v3.1.19 (Nov 13, 2023)
-
 # Changelog
+
+# v3.1.19 (Nov 13, 2023)
 
 Version bump.
 
 # v3.1.18 (Nov 7, 2023)
 
-# Changelog
-
 ## Bug Fixes
 - Fix issue with promotional eligibility key for tvOS paywalls
 
 # v3.1.17 (Nov 1, 2023)
-
-# Changelog
 
 ## Enhancements
 
