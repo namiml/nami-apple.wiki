@@ -1,5 +1,11 @@
 # Changelog
 
+# v3.1.20 (Nov 13, 2023)
+
+## Enhancements
+
+- Improved paywall eligibility detection
+
 # v3.1.19 (Nov 13, 2023)
 
 Version bump.
