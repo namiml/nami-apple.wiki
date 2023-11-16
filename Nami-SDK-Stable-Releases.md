@@ -1,6 +1,6 @@
 # Changelog
 
-# v3.1.20 (Nov 13, 2023)
+# v3.1.20 (Nov 16, 2023)
 
 ## Enhancements
 
