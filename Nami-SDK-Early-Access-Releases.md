@@ -1,3 +1,10 @@
+# v3.1.21-beta.01 (Nov 19, 2023)
+
+# Changelog
+
+## Enhancements
+- Improved support for Ventura paywall template
+
 # v3.1.19-beta.01 (Nov 8, 2023)
 
 # Changelog
