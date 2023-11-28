@@ -1,36 +1,39 @@
-# v3.1.21-beta.01 (Nov 19, 2023)
-
 # Changelog
+
+# v3.1.21-beta.02 (Nov 28, 2023)
+
+## Bug Fixes
+
+- [NC-3587] Fix incorrect styling in Ventura slide list 
+- [NC-3595/NC-3593] Fix Ventura checkbox not clickable and legal text not appearing fully
+- [NC-3597] Fix Ventura fitContent product button setting not working
+
+## Enhancements
+
+- [NC-3437] Support or-assertions in conditionals 
+- [NC-3585] Refactor `Nami.configure` function to support runtime reconfiguration 
+
+# v3.1.21-beta.01 (Nov 19, 2023)
 
 ## Enhancements
 - Improved support for Ventura paywall template
 
 # v3.1.19-beta.01 (Nov 8, 2023)
 
-# Changelog
-
 ## Enhancements
 - Initial support for Ventura paywall template
 
-
 # v3.1.18-beta.01 (Nov 6, 2023)
-
-# Changelog
 
 ## Enhancements
 - Add validate product groups feature flag that will block paywall raise and return `LaunchCampaignError.PRODUCT_GROUPS_NOT_FOUND` if on
 - Report product load errors if feature flag is enabled, returning launch error code `LaunchCampaignError.PRODUCT_DATA_NOT_FOUND`. Can callback after a successful campaign launch.
 
-
 # v3.0.0-rc.07 (Dec 7, 2022)
-
-# Changelog
 
 - Fix CI/CD workflow to continue to build project with Xcode 13.2.1
 
 # v3.0.0-rc.06 (Dec 2, 2022)
-
-# Changelog
 
 ## Breaking Changes
 
@@ -63,8 +66,6 @@
 
 # v3.0.0-rc.04 (Oct 18, 2022)
 
-# Changelog
-
 ## Bugfixes
 
 - Fixed issue with featured badge and [Paywall Smart Text](https://docs.namiml.com/docs/paywall-smart-text) on some paywall templates
@@ -80,8 +81,6 @@
 - Internal improvements to the CI/CD pipeline
 
 # v3.0.0-rc.03 (Sep 30, 2022)
-
-# Changelog
 
 ## New Features
 
@@ -102,10 +101,7 @@
 
 - Internal improvements to the CI/CD pipeline
 
-
 # v3.0.0-rc.02 (Jul 05, 2022)
-
-# Changelog
 
 ## New Features
 
@@ -117,16 +113,12 @@
 
 # v3.0.0-rc.01 (Jun 27, 2022)
 
-# Changelog
-
 ## New Features
 
 - Support for more paywall templates.
 - Improved image caching for template paywalls.
 
 # v3.0.0-alpha.05 (Jun 21, 2022)
-
-# Changelog
 
 ## New Features
 
@@ -143,8 +135,6 @@
 
 # v3.0.0-alpha.04 (Jun 08, 2022)
 
-# Changelog
-
 ## New Features
 
 - Improvements that simplify campaign launch
@@ -154,8 +144,6 @@
 
 # v3.0.0-alpha.02
 
-# Changelog
-
 ## New Features
 
 - Paywall template layout refinement
@@ -163,8 +151,6 @@
 - SDK interface updates for usability
 
 # v3.0.0-alpha.01 (May 17, 2022)
-
-# Changelog
 
 ## New Features
 
