@@ -2,17 +2,6 @@
 
 # v3.1.21-beta.02 (Nov 28, 2023)
 
-## Bug Fixes
-
-- [NC-3587] Fix incorrect styling in Ventura slide list 
-- [NC-3595/NC-3593] Fix Ventura checkbox not clickable and legal text not appearing fully
-- [NC-3597] Fix Ventura fitContent product button setting not working
-
-## Enhancements
-
-- [NC-3437] Support or-assertions in conditionals 
-- [NC-3585] Refactor `Nami.configure` function to support runtime reconfiguration 
-
 # v3.1.21-beta.01 (Nov 19, 2023)
 
 ## Enhancements
