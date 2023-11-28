@@ -2,6 +2,15 @@
 
 # v3.1.21-beta.02 (Nov 28, 2023)
 
+## Bug Fixes
+
+- [NC-3606] Resolve issue with causing incorrect slides to show due to contains assertion
+
+## Enhancements
+
+- [NC-3436] Support or-assertions in conditionals 
+- [NC-3419] Refactor `Nami.configure` function to support runtime reconfiguration 
+
 # v3.1.21-beta.01 (Nov 19, 2023)
 
 ## Enhancements
