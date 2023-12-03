@@ -1,5 +1,9 @@
 # Changelog
 
+# v3.1.21-beta.03 (Dec 3, 2023)
+
+- Resolve various issues for Ventura template
+
 # v3.1.21-beta.02 (Nov 28, 2023)
 
 ## Bug Fixes
