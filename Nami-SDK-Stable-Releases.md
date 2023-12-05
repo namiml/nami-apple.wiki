@@ -1,5 +1,20 @@
 # Changelog
 
+# v3.1.21 (Dec 5, 2023)
+
+## Enhancements
+
+- Improve `Nami.configure` to support runtime reconfiguration 
+- Support for runtime language switching for select plans
+- Support for product error states on select paywall templates
+- Support for `sku.pricePerWeek` smart text
+- Improved support for Ventura paywall template
+
+## Bug Fixes
+
+- Resolve issue with carousel display on iOS 14 devices
+- Resolve issue with image loading on iOS 14 devices
+
 # v3.1.20 (Nov 16, 2023)
 
 ## Enhancements
