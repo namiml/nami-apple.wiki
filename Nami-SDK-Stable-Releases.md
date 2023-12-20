@@ -1,5 +1,15 @@
 # Changelog
 
+# v3.1.22 (Dec 20, 2023)
+
+## Bugfixes
+
+- Resolve main thread hang in certain circumstances
+
+## Enhancements
+
+- Enhance how initial config files are used to improve fallback scenarios
+
 # v3.1.21 (Dec 5, 2023)
 
 ## Enhancements
