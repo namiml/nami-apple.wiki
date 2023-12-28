@@ -1,5 +1,15 @@
 # Changelog
 
+# v3.1.23 (Dec 28, 2023)
+
+## Bugfixes
+
+- Don't call `NamiPaywallManager.dismiss` completion handler multiple times
+
+## Maintenance
+
+- Optimize sku menu filtering
+
 # v3.1.22 (Dec 20, 2023)
 
 ## Bugfixes
