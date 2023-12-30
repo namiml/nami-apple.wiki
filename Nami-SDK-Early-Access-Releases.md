@@ -1,5 +1,11 @@
 # Changelog
 
+# v3.1.24-beta.01 (Dec 30, 2023)
+
+## Enhancements
+- Optimize launch when a lot of subscription groups exist
+- Move eligibility check to utility thread
+
 # v3.1.21-beta.03 (Dec 3, 2023)
 
 - Resolve various issues for Ventura template
