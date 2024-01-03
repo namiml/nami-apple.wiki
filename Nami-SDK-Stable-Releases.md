@@ -1,5 +1,11 @@
 # Changelog
 
+# v3.1.25 (Jan 3, 2024)
+
+## Bugfix
+
+- Fix issue with hang on paywall launch early in the lifecycle when product details were still being gathered.
+
 # v3.1.24 (Jan 2, 2024)
 
 ## Enhancements
