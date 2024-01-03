@@ -1,5 +1,11 @@
 # Changelog
 
+# v3.1.24 (Jan 2, 2024)
+
+## Enhancements
+
+- Improve eligibility detection performance when a lot of skus and/or subscription groups are present
+
 # v3.1.23 (Dec 28, 2023)
 
 ## Bugfixes
