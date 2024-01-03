@@ -1,6 +1,6 @@
 # Changelog
 
-# v3.1.25 (Jan 3, 2024)
+# v3.1.26 (Jan 3, 2024)
 
 ## Bugfix
 
