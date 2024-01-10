@@ -1,5 +1,11 @@
 # Changelog
 
+# v3.1.27 (Jan 9, 2024)
+
+## Bugfix
+
+- Fix issue where invalid products on paywall were causing CTA loading indicators to not clear
+
 # v3.1.26 (Jan 3, 2024)
 
 ## Bugfix
