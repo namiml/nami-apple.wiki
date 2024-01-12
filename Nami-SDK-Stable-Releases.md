@@ -1,5 +1,15 @@
 # Changelog
 
+# v3.1.28 (Jan 12, 2024)
+
+## Bugfix
+
+- Fix issue where sku type was marked unknown in the `registerBuySkuHandler` and `paywallActionHandler` callbacks.
+
+## Maintenance
+
+- Bump to Xcode 14.0.1 framework compilation
+
 # v3.1.27 (Jan 9, 2024)
 
 ## Bugfix
