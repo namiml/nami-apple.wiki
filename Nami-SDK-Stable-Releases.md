@@ -1,5 +1,19 @@
 # Changelog
 
+# v3.1.29 (Jan 23, 2024)
+
+# Changelog
+
+## New Features
+
+- For customers using Nami for purchase management, StoreKit 2 is now used for initiating the purchase flow on supported OS versions (e.g. iOS 15+, tvOS 15+).  Previously releases used StoreKit 2 on these OS versions for loading product information and determining customer eligibility on paywall.  Now, StoreKit 2 is also being used to present the App Store purchase flow. Previous OS versions will continue using StoreKit 1.
+
+## Maintenance
+- Bump compile toolchain to Xcode 14.1 per Apple (https://developer.apple.com/news/?id=jd9wcyov)
+- NamiPurchaseManager functions `skuPurchased` and `anySkuPurchased` are now `async`
+- Previously deprecated NamiPurchaseManager functions removed: `restorePurchases(handler: @escaping RestorePurchaseCompleteHandler)` `register(purchasesChangedHandler changeHandler: NamiPurchaseResponseHandler?)`
+- NamiPurchaseManager functions now marked deprecated: `skusForSKUIds(skuIds: [StoreId], productHandler: @escaping SKUsRequestCompletionHandler)` `func getRecord(forSKU skuId: StoreId) -> NamiPurchase?`
+
 # v3.1.28 (Jan 12, 2024)
 
 ## Bugfix
