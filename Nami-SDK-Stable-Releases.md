@@ -1,5 +1,13 @@
 # Changelog
 
+# 3.1.30 (Feb 4, 2024)
+
+# Changelog
+
+## Bugfix
+
+-  Resolve issue with paywall product load on iOS 14
+
 # v3.1.29 (Jan 23, 2024)
 
 # Changelog
