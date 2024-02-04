@@ -1,5 +1,3 @@
-# Changelog
-
 # 3.1.30 (Feb 4, 2024)
 
 # Changelog
