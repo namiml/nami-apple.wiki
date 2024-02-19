@@ -1,3 +1,15 @@
+# 3.1.31 (Feb 18, 2024)
+
+# Changelog
+
+## Bugfix
+
+-  Resolve issue conversion reporting when running on StoreKit 2
+
+## Enhancements
+
+- Support for dynamic purchase buttons
+
 # 3.1.30 (Feb 4, 2024)
 
 # Changelog
