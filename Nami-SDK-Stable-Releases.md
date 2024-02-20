@@ -4,7 +4,7 @@
 
 ## Bugfix
 
-- Resolve issue conversion reporting when running on StoreKit 2 for certain plans
+- Resolve issue conversion reporting when running on StoreKit 2 impacting certain plans
 - Resolve and issue applying drop shadows on elements inside product containers
 
 ## Enhancements
