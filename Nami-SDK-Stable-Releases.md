@@ -1,3 +1,11 @@
+# 3.1.32 (Feb 27, 2024)
+
+# Changelog
+
+## Bugfix
+
+- Resolve an issue with selected product border on certain paywall templates
+
 # 3.1.31 (Feb 19, 2024)
 
 # Changelog
