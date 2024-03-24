@@ -1,3 +1,11 @@
+# 3.1.33 (Mar 24, 2024)
+
+# Changelog
+
+## Bugfix
+
+- Resolve an issue with selected product price display on templates supporting carousels and product groups 
+
 # 3.1.32 (Feb 28, 2024)
 
 # Changelog
