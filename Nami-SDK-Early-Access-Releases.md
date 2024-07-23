@@ -1,5 +1,14 @@
 # Changelog
 
+# v3.2.1-beta.02 (Jul 23, 2024)
+
+# Enhancements
+- Support for horizontal items in responsive grid
+- Support for hidden components
+
+# Bug Fixes
+- Fix top content cutoff on conch template
+
 # v3.2.1-beta.01 (Jul 18, 2024)
 
 # New Features
