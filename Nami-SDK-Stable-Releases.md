@@ -1,3 +1,34 @@
+# 3.2.1 (Jul 24, 2024)
+
+# New Features
+- Add new responsive grid component 
+- Support advanced video features
+
+# Enhancements
+- Add Paywall Launch Context customObject for responsive grid
+- Support introductoryPricePerMonth smart text
+- Modify header behavior for collapse component
+- Don't require session id for impression 
+- Support hero video at top of background container 
+- Collapse component analytics should use component title
+- Support for horizontal items in responsive grid
+- Support for hidden components
+
+# Bug Fixes
+- Fix video unmute after several launches
+- Fix issue with test app campaign interaction
+- Fix collapse logic with multiple collapsible components 
+- Fix issue with fallback image when video is paused
+- Fix issue causing image loading spinner and flashing
+- Fix issue with icons not aligning properly
+- Fix issue with video playback on subsequent launch of same paywall
+- Fix issue with header and content not aligning exactly 
+- Fix top content cutoff on conch template
+
+# Maintainence
+- Add test app support for staging QA app platform id
+
+
 # 3.2.0 (Jun 5, 2024)
 
 # Changelog
