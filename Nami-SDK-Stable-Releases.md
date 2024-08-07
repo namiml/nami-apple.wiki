@@ -1,3 +1,17 @@
+# 3.2.2 (Aug 7, 2024)
+
+# New Features
+- Add post-conversion event support
+
+# Enhancements
+- Support orientation change conditionals
+- Support dynamic text font color from data source
+
+# Bug Fixes
+- Fix collapse component scroll on long content
+- Fix bullet list text not changing on product group change for Lionfish
+- Fix issue with app supplied video details not changing after initial launch
+
 # 3.2.1 (Jul 24, 2024)
 
 # New Features
