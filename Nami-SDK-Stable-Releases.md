@@ -5,7 +5,7 @@
 
 # Enhancements
 - Move initial product load to default priority queue
-- use disableSingleGroup flag for more precise eligibility check
+- Use disableSingleGroup flag for more precise eligibility check
 
 # 3.2.2 (Aug 7, 2024)
 
