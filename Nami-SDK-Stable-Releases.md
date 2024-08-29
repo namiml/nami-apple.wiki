@@ -1,3 +1,12 @@
+# 3.2.3 (Aug 29, 2024)
+
+# Bug Fixes
+- Fix issue with spacer component with fixed height and safe area margin
+
+# Enhancements
+- Move initial product load to default priority queue
+- use disableSingleGroup flag for more precise eligibility check
+
 # 3.2.2 (Aug 7, 2024)
 
 # New Features
