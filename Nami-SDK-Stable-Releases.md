@@ -11,7 +11,7 @@
 - Fix issue where a failed device registration wouldn't block fetching paywalls
 - Fix support for 'dd' date formatte
 - Fix issue with conditions on carousel
-- Fix product information not appear on iOS 14.4
+- Fix product display bug on iOS 14.4
 
 # 3.2.3 (Aug 29, 2024)
 
