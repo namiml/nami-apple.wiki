@@ -1,3 +1,8 @@
+# 3.2.5 (Sep 27, 2024)
+
+## Bug Fixes
+- Resolve an issue with detecting invalid products
+
 # 3.2.4 (Sep 26, 2024)
 
 ## Enhancements
