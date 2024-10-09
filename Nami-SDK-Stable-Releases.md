@@ -1,3 +1,11 @@
+# 3.2.6 (Oct 9, 2024)
+
+## Enhancements
+- Adjust handling of validate product group to utilize paywall capabilities
+
+## Bug Fixes
+- On multipage paywall, pause page 1 video when navigating to separate page 
+
 # 3.2.5 (Sep 27, 2024)
 
 ## Bug Fixes
