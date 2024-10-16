@@ -19,7 +19,7 @@
 ## Bug Fixes
 - Fix issue with carousel height
 - Fix vertical alignment to background container was not setting properly
-- Fix issue where certain event were sent to the API when they should have been
+- Fix issue where certain event were sent to the API when they should not have been
 - Fix issue where profile updates we attempted, even if a device id was not registered
 - Fix issue where a failed device registration wouldn't block fetching paywalls
 - Fix support for 'dd' date formatte
