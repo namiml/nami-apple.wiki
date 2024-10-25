@@ -1,3 +1,9 @@
+# 3.2.7 (Oct 25, 2024)
+
+## Bug Fixes
+- Resolve issue with accessibility on toggle component
+- Resolve an issue where the StoreKit receipt didn't refresh properly
+
 # 3.2.6 (Oct 9, 2024)
 
 ## Enhancements
