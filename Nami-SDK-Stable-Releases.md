@@ -1,4 +1,4 @@
-# 3.2.7 (Oct 25, 2024)
+# 3.2.7 (Oct 27, 2024)
 
 ## Bug Fixes
 - Resolve issue with accessibility on toggle component
