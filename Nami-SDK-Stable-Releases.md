@@ -1,7 +1,7 @@
 # 3.2.8 (Nov 7, 2024)
 
 ## Enhancements
-- Improve StoreKit 2-based purchase event handling
+- Further refinements to StoreKit 2-based purchase event handling
 
 ## Bug Fixes
 - Resolve issue where sometimes product button didn't appear when the product container contained a collapse component
