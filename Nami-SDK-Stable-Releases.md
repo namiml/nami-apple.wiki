@@ -1,3 +1,12 @@
+# 3.2.9 (Jan 11, 2024)
+
+## Enhancements
+- Improve reliability of launching a deep link campaign from an app cold start
+
+## Bug Fixes
+- Work around issue on StoreKit 2 on OS 18.2 where StoreKit 2 may not be able to present the App Store payment sheet, resulting in system error message `Could not get confirmation scene ID for <product> purchase`
+- Fix an issue with the video component where audio could continue playing after paywall close
+
 # 3.2.8 (Nov 7, 2024)
 
 ## Enhancements
