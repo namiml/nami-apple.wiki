@@ -1,4 +1,4 @@
-# 3.2.9 (Jan 13, 2024)
+# 3.2.9 (Jan 13, 2025)
 
 ## Enhancements
 - Improve reliability of launching a deep link campaign from an app cold start
