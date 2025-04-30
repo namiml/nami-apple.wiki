@@ -1,3 +1,21 @@
+# 3.2.10 (Apr 30, 2025)
+
+## New Features
+- Add support for radio button component
+- Support confirm before purchase for purchase buttons
+
+## Enhancements
+- Improve reliability of launching a deep link campaign from an app cold start
+- Support disabling & enabling user interaction `NamiPaywallManager.allowUserInteraction`
+- Improve performance of smart text processing
+
+## Bug Fixes
+- Resolve an issue with anonymous mode that prevented paywall data fetch
+- Resolve a potential background crash fetching storefront details using StoreKit1
+- Fix missing loading indicator on purchase buttons
+- Fix an issue where commas in a bulleted list would create newlines
+- Resolve some potential data races
+
 # 3.2.9 (Jan 13, 2025)
 
 ## Enhancements
