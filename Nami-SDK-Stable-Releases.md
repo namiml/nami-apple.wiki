@@ -1,3 +1,13 @@
+# 3.2.11 (May 22, 2025)
+
+## Enhancements
+- Improve efficiency of over-the-air font downloading
+
+## Bug Fixes
+- Resolve an issue with disabling user interaction on tvOS
+- Resolve a threading access issue in the availableCampaignsHandler
+- Resolve a data race issue with StoreKit on receipt refresh
+
 # 3.2.10 (Apr 30, 2025)
 
 ## New Features
