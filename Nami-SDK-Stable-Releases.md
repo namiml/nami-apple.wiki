@@ -1,3 +1,38 @@
+# 3.3.0.1 (Jul 9, 2025)
+
+## New Features
+
+- **Nami Flow**  
+  - Initial support for Nami Flow experiences
+
+- **New UI Components**  
+  - Added toggle switch UI component with animation improvements and accessibility support  
+  - New form components to capture user input
+
+- **Device & Platform Context**  
+  - Device ID generation now occurs on-device for improved first-run experience
+
+- **Accessibility Improvements**  
+  - Support for VoiceOver screenreader text on toggle switches, carousels, and video components.  
+  - Added accessibility hints for better navigation.  
+  - Improved default focus behavior for Apple TV remote users.
+
+## Bug Fixes
+
+- Resolved misalignment issues with Apple TV headers
+- Fixed rendering issues with fill images on Apple.  
+- Corrected toggle aspect ratio bugs on iOS.  
+- Improved screenreader interaction with carousel elements.  
+- Investigated and patched iOS 18.5-specific behavior on iPad.
+
+## Enhancements
+
+- Faster config dictionary load times for better launch performance  
+- Side-loaded assets now supported via the Nami Resource Manager  
+- Gradient backgrounds can now be constructed from dynamic hex color values
+- Conditional data source looping is now supported
+- More robust handling of anonymous mode and audience splits
+
 # 3.2.11 (May 22, 2025)
 
 ## Enhancements
