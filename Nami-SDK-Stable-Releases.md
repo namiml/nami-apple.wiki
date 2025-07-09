@@ -3,7 +3,7 @@
 ## New Features
 
 - **Nami Flow**  
-  - Initial support for Nami Flow experiences
+  - Support for Nami Flow experiences
 
 - **New UI Components**  
   - Added toggle switch UI component with animation improvements and accessibility support  
